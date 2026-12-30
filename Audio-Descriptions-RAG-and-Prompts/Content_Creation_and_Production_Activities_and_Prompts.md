@@ -1,7 +1,9 @@
 # Audio Descriptions: human-managed content creation and production activities and prompts
 
-**Prepared:** 20 November 2026 · **Source revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`  
-**Source:** [Double-FW/Audio-Descriptions](https://github.com/Double-FW/Audio-Descriptions/tree/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1)  
+**Prepared:** 20 November 2026 · **Source alignment checked:** 30 December 2026 · **Source revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
+
+**Source:** [Double-FW/Audio-Descriptions](https://github.com/Double-FW/Audio-Descriptions/tree/e81806ba69b74e1eaa9b58939d8a1d1b52582d07)
+
 **Audience:** authors, editors, designers, publishers, communication teams, producers, commissioners, access-service practitioners and technical/quality partners.
 
 ## Where the repository is useful
