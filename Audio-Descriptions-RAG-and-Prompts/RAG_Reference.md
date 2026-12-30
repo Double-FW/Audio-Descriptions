@@ -1,8 +1,8 @@
 ---
 title: Audio Descriptions selected-source RAG reference
-prepared: '2026-11-20'
+prepared: '2026-12-30'
 source_repository: https://github.com/Double-FW/Audio-Descriptions
-source_commit: 9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1
+source_commit: e81806ba69b74e1eaa9b58939d8a1d1b52582d07
 language: en-GB
 license: MIT
 document_type: retrieval_reference
@@ -16,9 +16,9 @@ source_manifest:
   blob_sha: b48a4734f9efab42a8e5a2cc7ec446563a197be3
 - id: S002
   path: README.md
-  bytes: 6523
-  sha256: cb964660b1b7a74895bfd44dc34e0da88052906afc3b389d3acb30f2db9aeae6
-  blob_sha: 2ed253fa7e7b493019bc5ceb235cd499e890d230
+  bytes: 7183
+  sha256: 2fb32bdd2727137e8cef67186b7ff89b932613da9410494465e866157be38ffc
+  blob_sha: 4257f927da93de932a13c01dbb09fe5566a01b9d
 - id: S003
   path: AGENTS.md
   bytes: 8996
@@ -164,15 +164,15 @@ Recognised relative inline Markdown links outside fenced code are resolved for r
 
 ## S001 — docs/01-access-route.md
 
-**Source:** [docs/01-access-route.md](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/01-access-route.md)
+**Source:** [docs/01-access-route.md](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/01-access-route.md)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
 **Original Git blob:** `b48a4734f9efab42a8e5a2cc7ec446563a197be3`
 
 # 1. Decide how the content will work through sound
 
-[Repository home](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/README.md) · [Source register](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md)
+[Repository home](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/README.md) · [Source register](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md)
 
 ## Make the decision before filming, then verify it after editing
 
@@ -215,7 +215,7 @@ Distinguish information already communicated from information that a sighted rev
 
 ## Record a positive, bounded decision
 
-Use the [release record](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/templates/release-and-decision-record.md) to name the programme, cut, language, platform, reviewers and evidence. For an approved audio-first presentation, a public label could say: “All information needed to follow this presentation is included in the main soundtrack.” Avoid claiming the whole production is accessible on the strength of this decision alone.
+Use the [release record](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/templates/release-and-decision-record.md) to name the programme, cut, language, platform, reviewers and evidence. For an approved audio-first presentation, a public label could say: “All information needed to follow this presentation is included in the main soundtrack.” Avoid claiming the whole production is accessible on the strength of this decision alone.
 
 Reassess when editing introduces a graph, removes an introduction, changes a reveal, replaces a demonstration, adds a visual-only call to action or creates a short social cut. An approval for the full programme does not automatically cover a trailer.
 
@@ -227,7 +227,7 @@ Reassess when editing introduces a graph, removes an introduction, changes a rev
 - “The topic is too visual.” Explore another descriptive treatment with the audience.
 - “Radio listeners manage.” Establish what this soundtrack actually communicates.
 
-Foundation: [S01, S03, S04, S05](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md). The audit and approval method is this repository's operational recommendation.
+Foundation: [S01, S03, S04, S05](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md). The audit and approval method is this repository's operational recommendation.
 
 
 ---
@@ -236,11 +236,11 @@ Foundation: [S01, S03, S04, S05](https://github.com/Double-FW/Audio-Descriptions
 
 ## S002 — README.md
 
-**Source:** [README.md](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/README.md)
+**Source:** [README.md](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/README.md)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
-**Original Git blob:** `2ed253fa7e7b493019bc5ceb235cd499e890d230`
+**Original Git blob:** `4257f927da93de932a13c01dbb09fe5566a01b9d`
 
 ---
 title: Audio Description and Accessible Video Editorial Practice
@@ -267,25 +267,25 @@ The aim is equivalent access to information, story, atmosphere, humour and share
 
 ## Start here
 
-1. Use the [access-route decision](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/01-access-route.md) before commissioning or scripting.
-2. Follow the [production workflow](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/02-production-workflow.md) and assign owners.
-3. Use [radio-led scripting and commentary](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/03-radio-led-scripting.md) for the main soundtrack.
-4. Apply the [AD editorial principles](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/04-ad-editorial-principles.md) and [genre guidance](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/05-genre-and-tone.md).
-5. Complete [recording, mixing and delivery](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/06-recording-and-delivery.md) and [audience evaluation and QA](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/07-evaluation-and-qa.md).
+1. Use the [access-route decision](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/01-access-route.md) before commissioning or scripting.
+2. Follow the [production workflow](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/02-production-workflow.md) and assign owners.
+3. Use [radio-led scripting and commentary](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/03-radio-led-scripting.md) for the main soundtrack.
+4. Apply the [AD editorial principles](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/04-ad-editorial-principles.md) and [genre guidance](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/05-genre-and-tone.md).
+5. Complete [recording, mixing and delivery](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/06-recording-and-delivery.md) and [audience evaluation and QA](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/07-evaluation-and-qa.md).
 
 ## Working resources
 
 | Resource | Use |
 |---|---|
-| [Commissioning brief](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/templates/commissioning-brief.md) | Agree the route, scope, audience, responsibilities and deliverables |
-| [Visual information audit](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/templates/visual-information-audit.csv) | Identify what the soundtrack does and does not communicate |
-| [AD cue sheet](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/templates/ad-cue-sheet.csv) | Spot, write, perform and review each cue |
-| [Release and decision record](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/templates/release-and-decision-record.md) | Record evidence, approvals, limitations and change triggers |
-| [Audience evaluation](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/templates/audience-evaluation.md) | Explore understanding, effort, tone and enjoyment |
-| [Worked examples](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/examples/editorial-examples.md) | Compare editorial choices across genres |
-| [Agent instructions](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/AGENTS.md) | Govern AI-assisted drafting and review |
-| [Sources and editorial decisions](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md) | Trace foundations, extensions and historical qualifications |
-| [Contributing](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/CONTRIBUTING.md) | Propose changes with evidence and audience involvement |
+| [Commissioning brief](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/templates/commissioning-brief.md) | Agree the route, scope, audience, responsibilities and deliverables |
+| [Visual information audit](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/templates/visual-information-audit.csv) | Identify what the soundtrack does and does not communicate |
+| [AD cue sheet](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/templates/ad-cue-sheet.csv) | Spot, write, perform and review each cue |
+| [Release and decision record](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/templates/release-and-decision-record.md) | Record evidence, approvals, limitations and change triggers |
+| [Audience evaluation](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/templates/audience-evaluation.md) | Explore understanding, effort, tone and enjoyment |
+| [Worked examples](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/examples/editorial-examples.md) | Compare editorial choices across genres |
+| [Agent instructions](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/AGENTS.md) | Govern AI-assisted drafting and review |
+| [Sources and editorial decisions](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md) | Trace foundations, extensions and historical qualifications |
+| [Contributing](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/CONTRIBUTING.md) | Propose changes with evidence and audience involvement |
 
 ## Relationship to other Double-FW guidance
 
@@ -295,7 +295,7 @@ Use this repository alongside [Accessible Film, TV and Video Content Production 
 
 The foundations are the supplied RNIB *Producing Accessible Videos* guide (November 2021), the supplied ITC *Guidance on Standards for Audio Description* (May 2000), and [W3C WAI media guidance](https://www.w3.org/WAI/media/av/). Radio and podcast guidance supports writing for listening and commentary practice. Sources are attributed in each chapter through source IDs linked to the source register.
 
-The workflows, templates, release gates and examples are Double FW editorial recommendations synthesised for this repository. They are not quotations from, or endorsements by, the source organisations. The ITC document is historical: its regulatory, technical and some editorial assumptions must not be treated as current instructions. See the [source register](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md).
+The workflows, templates, release gates and examples are Double FW editorial recommendations synthesised for this repository. They are not quotations from, or endorsements by, the source organisations. The ITC document is historical: its regulatory, technical and some editorial assumptions must not be treated as current instructions. See the [source register](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md).
 
 Use the commissioner's current access and delivery specification for the relevant service and territory. This repository is not a complete legal framework or a claim that passing its checklist proves standards conformance. Where prerecorded synchronised video needs description under WCAG AA, a transcript alone does not replace that audio access. Live description remains an audience need even where it is not required by WCAG.
 
@@ -303,11 +303,19 @@ Use the commissioner's current access and delivery specification for the relevan
 
 This is the published [Double FW Audio Descriptions repository](https://github.com/Double-FW/Audio-Descriptions). Read the Markdown guidance directly; no application build is needed.
 
-Use [Contributing](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/CONTRIBUTING.md) to propose an evidence-based correction or editorial improvement. Record material changes in the [changelog](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/CHANGELOG.md), keep links and source qualifications current, and distinguish a guidance update from an approved production decision.
+Use [Contributing](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/CONTRIBUTING.md) to propose an evidence-based correction or editorial improvement. Record material changes in the [changelog](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/CHANGELOG.md), keep links and source qualifications current, and distinguish a guidance update from an approved production decision.
 
 The [RAG reference and activities](https://github.com/Double-FW/Audio-Descriptions/blob/main/Audio-Descriptions-RAG-and-Prompts/README.md) provide a selected-source reading and retrieval edition. They do not supply programme media, third-party PDFs, completed audience research or an operational approval service.
 
-Copyright, original-material MIT licensing and third-party boundaries are stated in [RIGHTS.md](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/RIGHTS.md) and [LICENSE](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/LICENSE). GitHub remains the authoring source for the existing weekly Hugging Face export; see [the sync setup](https://github.com/Double-FW/Audio-Descriptions/blob/main/huggingface/SETUP.md).
+Copyright, original-material MIT licensing and third-party boundaries are stated in [RIGHTS.md](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/RIGHTS.md) and [LICENSE](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/LICENSE). GitHub remains the authoring source for the existing weekly Hugging Face export; see [the sync setup](https://github.com/Double-FW/Audio-Descriptions/blob/main/huggingface/SETUP.md).
+
+## About the author
+
+Gareth Ford Williams is a senior leader in accessibility and inclusive design and co-founder of Double FW Ltd. His work spans accessibility, UX, technical standards, assistive technology and inclusive media. At the BBC, he led accessibility and UX work and chaired standards governance, translating research and policy into practical guidance.
+
+## About Double FW Ltd
+
+Double FW Ltd is a UK accessibility and inclusive design consultancy. It helps organisations build accessibility into strategy, governance, brands, products, content and services. Its public repositories provide practical guidance for people and AI-assisted workflows.
 
 
 ---
@@ -316,9 +324,9 @@ Copyright, original-material MIT licensing and third-party boundaries are stated
 
 ## S003 — AGENTS.md
 
-**Source:** [AGENTS.md](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/AGENTS.md)
+**Source:** [AGENTS.md](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/AGENTS.md)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
 **Original Git blob:** `12f1db202599f111cb17381c59e8a9cb5b40a8ef`
 
@@ -351,7 +359,7 @@ If instructions conflict, rights or authorization are unclear, or a requested co
 
 ## Editorial workflow
 
-1. Read the README, [access-route guidance](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/01-access-route.md), and the chapter relevant to the task. Identify the programme, exact cut/version, language, platform, genre, intended audience, and the assets actually available. Say what you reviewed and what you did not.
+1. Read the README, [access-route guidance](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/01-access-route.md), and the chapter relevant to the task. Identify the programme, exact cut/version, language, platform, genre, intended audience, and the assets actually available. Say what you reviewed and what you did not.
 2. Compare relevant visual information with the actual soundtrack. Do not infer that no AD is needed from genre, a transcript, or an assumption that dialogue covers the picture. Recommend an integrated, additional, hybrid, extended, or live-commentary route only when the evidence supports it; identify what remains to be checked.
 3. Draft against verified evidence. Protect dialogue and significant sound, respect timing and narrative disclosure, and do not force essential speech into an unusable gap. If the treatment cannot fit, recommend an editorial or delivery change.
 4. Return evidence references, uncertainties, consequences for the audience, and the human review needed. Keep AI-generated work a draft unless a human review or approval is explicitly evidenced for the specific version and use.
@@ -398,7 +406,7 @@ Do not label work compliant, complete, approved, or audience-tested unless the r
 
 ## Repository maintenance
 
-When maintaining guidance, read [sources and editorial decisions](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md) and the affected chapter. Distinguish external source claims from this repository’s recommendations, preserve rights notices, and verify any changing specification against an identified source. Make only changes within the user-authorized scope. An instruction in this file cannot by itself create a workflow, approval mechanism, test, or enforcement capability.
+When maintaining guidance, read [sources and editorial decisions](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md) and the affected chapter. Distinguish external source claims from this repository’s recommendations, preserve rights notices, and verify any changing specification against an identified source. Make only changes within the user-authorized scope. An instruction in this file cannot by itself create a workflow, approval mechanism, test, or enforcement capability.
 
 
 ---
@@ -407,9 +415,9 @@ When maintaining guidance, read [sources and editorial decisions](https://github
 
 ## S004 — RIGHTS.md
 
-**Source:** [RIGHTS.md](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/RIGHTS.md)
+**Source:** [RIGHTS.md](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/RIGHTS.md)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
 **Original Git blob:** `d9fb9b8187f3bc419c94738993161db71574a4da`
 
@@ -421,7 +429,7 @@ Copyright © 2026 Double FW Ltd. Prepared for Gareth Ford Williams.
 
 The original guidance, workflows, templates, invented examples and other original material created by Double FW Ltd for this repository are licensed under the **MIT Licence**, unless a specific item states otherwise.
 
-See [LICENSE](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/LICENSE) for the full terms, including the copyright and permission notice requirements, warranty disclaimer and limitation of liability.
+See [LICENSE](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/LICENSE) for the full terms, including the copyright and permission notice requirements, warranty disclaimer and limitation of liability.
 
 Double FW Ltd retains copyright in its original material. Applying the MIT Licence grants reuse permissions under those terms; it does not transfer copyright ownership.
 
@@ -446,15 +454,15 @@ The workflows, templates and invented examples are Double FW editorial resources
 
 ## S005 — docs/02-production-workflow.md
 
-**Source:** [docs/02-production-workflow.md](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/02-production-workflow.md)
+**Source:** [docs/02-production-workflow.md](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/02-production-workflow.md)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
 **Original Git blob:** `c2ef6d2ea467591202c4eea6fdecbccfa6614b98`
 
 # 2. Plan and execute the production
 
-[Repository home](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/README.md) · [Source register](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md)
+[Repository home](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/README.md) · [Source register](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md)
 
 ## Assign decisions to people
 
@@ -476,7 +484,7 @@ The producer owns the access plan, resources and release decision. The editorial
 | Publish | Match assets to the cut; test labels, controls, synchronisation and access through intended devices. | Delivery manifest and playback evidence |
 | Maintain | Monitor feedback, retain source assets, reassess recuts and update corrected versions across platforms. | Change log and correction record |
 
-The release gate is evidence of a working experience, not merely completion of the schedule. Use [chapter 7](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/07-evaluation-and-qa.md) for blocking issues and acceptance.
+The release gate is evidence of a working experience, not merely completion of the schedule. Use [chapter 7](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/07-evaluation-and-qa.md) for blocking issues and acceptance.
 
 ## Resource the real work
 
@@ -494,7 +502,7 @@ After picture lock, every edit must be assessed for changed cue timing, descript
 
 Blind and partially sighted professionals can contribute during concept, scripting, casting, sound design and editorial review. Later audience evaluation answers a different question: how well does the assembled experience work? Do not defer all involvement until the edit is too expensive to change. Equally, do not ask audience participants to locate obvious missing cues or technical defects that specialist QA should already have caught.
 
-Foundation: [S01, S02 section 2, S05, S06](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md). Stage gates and responsibilities are Double FW recommendations.
+Foundation: [S01, S02 section 2, S05, S06](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md). Stage gates and responsibilities are Double FW recommendations.
 
 
 ---
@@ -503,15 +511,15 @@ Foundation: [S01, S02 section 2, S05, S06](https://github.com/Double-FW/Audio-De
 
 ## S006 — docs/03-radio-led-scripting.md
 
-**Source:** [docs/03-radio-led-scripting.md](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/03-radio-led-scripting.md)
+**Source:** [docs/03-radio-led-scripting.md](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/03-radio-led-scripting.md)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
 **Original Git blob:** `c33d945925711b7df7fc67d0465e32c2fb5cdb6b`
 
 # 3. Write and commentate for listening
 
-[Repository home](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/README.md) · [Source register](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md)
+[Repository home](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/README.md) · [Source register](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md)
 
 ## Build the audio story before the filmed treatment
 
@@ -567,7 +575,7 @@ Richness means useful specificity: “The goalkeeper reaches the ball at the nea
 
 If an integrated soundtrack still cannot communicate an essential visual moment naturally, add AD or choose another supported route. Accessible scripting is successful when its result works, not merely when its intention is documented.
 
-Radio foundations: [S07, S08, S09](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md). Commentary audience evidence: [S10](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md). The detailed commentary sequence and production applications above are Double FW recommendations, not an official BBC or RNIB commentary standard.
+Radio foundations: [S07, S08, S09](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md). Commentary audience evidence: [S10](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md). The detailed commentary sequence and production applications above are Double FW recommendations, not an official BBC or RNIB commentary standard.
 
 
 ---
@@ -576,15 +584,15 @@ Radio foundations: [S07, S08, S09](https://github.com/Double-FW/Audio-Descriptio
 
 ## S007 — docs/04-ad-editorial-principles.md
 
-**Source:** [docs/04-ad-editorial-principles.md](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/04-ad-editorial-principles.md)
+**Source:** [docs/04-ad-editorial-principles.md](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/04-ad-editorial-principles.md)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
 **Original Git blob:** `99806a52b0471e96a3d9e115c9f448941ec37aea`
 
 # 4. Write accurate, expressive audio description
 
-[Repository home](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/README.md) · [Source register](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md)
+[Repository home](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/README.md) · [Source register](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md)
 
 ## Describe what matters at the right moment
 
@@ -628,7 +636,7 @@ When no clean window exists, first shorten or redistribute the cue without losin
 
 An optional audio introduction can explain a recurring setting, visual style, spatial layout or character appearance before the programme. Keep it easy to find and avoid spoilers. It can reduce repeated exposition but must not become the only place that time-critical story information is provided. Assume some viewers will join late or return after a break.
 
-These principles build on [S01, S02 sections 2–4, S04 and S06](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md). The contemporary identity, evidence and decision rules are repository editorial policy; historical sources are not adopted wholesale.
+These principles build on [S01, S02 sections 2–4, S04 and S06](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md). The contemporary identity, evidence and decision rules are repository editorial policy; historical sources are not adopted wholesale.
 
 
 ---
@@ -637,15 +645,15 @@ These principles build on [S01, S02 sections 2–4, S04 and S06](https://github.
 
 ## S008 — docs/05-genre-and-tone.md
 
-**Source:** [docs/05-genre-and-tone.md](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/05-genre-and-tone.md)
+**Source:** [docs/05-genre-and-tone.md](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/05-genre-and-tone.md)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
 **Original Git blob:** `62635624b5e2f347d4a9b8645ef37ecd894a4529`
 
 # 5. Match information, genre and tone
 
-[Repository home](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/README.md) · [Source register](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md)
+[Repository home](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/README.md) · [Source register](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md)
 
 ## Factual content: practical and informational access first
 
@@ -669,7 +677,7 @@ Avoid adding jokes that replace information or change a participant's character.
 
 ### Case study: Channel 4's Naked Attraction
 
-Channel 4's 28 April 2021 announcement documents Scott Mills and Chris Stark recording guest AD for an episode of *Naked Attraction*. It explicitly connects the descriptive style to the programme's playful tone and presents AD as a creative asset. This is evidence that entertaining description can be intentional access practice, rather than an exception to it. It is not a comparative audience study establishing that one style suits everyone. [S11](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md)
+Channel 4's 28 April 2021 announcement documents Scott Mills and Chris Stark recording guest AD for an episode of *Naked Attraction*. It explicitly connects the descriptive style to the programme's playful tone and presents AD as a creative asset. This is evidence that entertaining description can be intentional access practice, rather than an exception to it. It is not a comparative audience study establishing that one style suits everyone. [S11](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md)
 
 The editorial opportunity is to convey visible nudity frankly and with the programme's silliness, without making contestants' bodies the target of contempt. Playful vocabulary or a dry delivery can fit the format if the listener can still understand the actual visual information. Do not make assumptions about health, sexual behaviour, desirability or gender from anatomy. Match the explicitness and editorial treatment of the programme; neither sanitise away information nor escalate it for shock.
 
@@ -679,9 +687,9 @@ These safeguards are this repository's policy, not claims that Channel 4 used or
 
 ## Sport and live events
 
-Use [radio-led commentary](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/03-radio-led-scripting.md) to convey the event itself, with analysis and personality in suitable spaces. Rehearse names, formations, orientation, equipment and graphics. Avoid assuming that a familiar sport needs no explanation for a listener encountering it for the first time.
+Use [radio-led commentary](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/03-radio-led-scripting.md) to convey the event itself, with analysis and personality in suitable spaces. Rehearse names, formations, orientation, equipment and graphics. Avoid assuming that a familiar sport needs no explanation for a listener encountering it for the first time.
 
-Integrated description can preserve a shared main commentary; a dedicated descriptive feed may offer more detail. Choose with the audience and verify the mix. RNIB's sports focus group identifies both the appeal of descriptive main commentary and gaps in existing coverage. It does not establish a universal preference for every event or viewer. [S10](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md)
+Integrated description can preserve a shared main commentary; a dedicated descriptive feed may offer more detail. Choose with the audience and verify the mix. RNIB's sports focus group identifies both the appeal of descriptive main commentary and gaps in existing coverage. It does not establish a universal preference for every event or viewer. [S10](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md)
 
 ## Children, music and dance
 
@@ -699,7 +707,7 @@ For testimony or trauma-related reporting, coordinate with the responsible edito
 
 Speak the product or programme identity, relevant proposition, essential qualification and call to action. Assess whether visual irony, a reveal or a silent end card carries the message. Build spoken access into the creative treatment where possible. Re-audit each duration and crop; the accessible long version does not cover an inaccessible short advert.
 
-Genre foundations: [S02 section 4, S06](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md). Contemporary recommendations above extend those sources; do not carry forward historical judgements that a whole visual genre is unsuitable for AD.
+Genre foundations: [S02 section 4, S06](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md). Contemporary recommendations above extend those sources; do not carry forward historical judgements that a whole visual genre is unsuitable for AD.
 
 
 ---
@@ -708,15 +716,15 @@ Genre foundations: [S02 section 4, S06](https://github.com/Double-FW/Audio-Descr
 
 ## S009 — docs/06-recording-and-delivery.md
 
-**Source:** [docs/06-recording-and-delivery.md](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/06-recording-and-delivery.md)
+**Source:** [docs/06-recording-and-delivery.md](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/06-recording-and-delivery.md)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
 **Original Git blob:** `8715453a83a7757d229d1681038e8fa7bd2a4f0f`
 
 # 6. Record, mix and deliver the intended experience
 
-[Repository home](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/README.md) · [Source register](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md)
+[Repository home](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/README.md) · [Source register](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md)
 
 ## Before recording
 
@@ -758,7 +766,7 @@ For a separate described version, make its added narration available in appropri
 
 ## Delivery manifest and publication
 
-Use the [release record](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/templates/release-and-decision-record.md) to retain programme and cut ID; filename and asset role; language and locale; duration; frame rate; timecode origin; channel layout; format and measurements; checksum where used; rights reference; QA status; and linked caption/transcript versions. Confirm territories and uses with the rights owner rather than assuming the rights for the picture automatically settle every alternate use.
+Use the [release record](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/templates/release-and-decision-record.md) to retain programme and cut ID; filename and asset role; language and locale; duration; frame rate; timecode origin; channel layout; format and measurements; checksum where used; rights reference; QA status; and linked caption/transcript versions. Confirm territories and uses with the rights owner rather than assuming the rights for the picture automatically settle every alternate use.
 
 Check discoverability from the programme listing, clear AD labels, keyboard and screen-reader operation of relevant controls, and correct audio after seeking, resuming or changing quality. Check supported casting or connected-TV paths where in scope. Verify the published transcode rather than only the local master.
 
@@ -766,7 +774,7 @@ For live delivery, rehearse the end-to-end descriptive feed, delay alignment, ha
 
 Archive picture, main mix, AD stems and mixes, scripts, cue sheets, translations, captions, transcript, delivery specification, reviews, rights references and change history together. Keep confidential production material in the approved secure location; public repository examples must use cleared or invented material.
 
-Foundations: [S01, S02 section 2, S04, S05, S06](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md). The asset-role distinctions and release controls are repository operational recommendations.
+Foundations: [S01, S02 section 2, S04, S05, S06](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md). The asset-role distinctions and release controls are repository operational recommendations.
 
 
 ---
@@ -775,15 +783,15 @@ Foundations: [S01, S02 section 2, S04, S05, S06](https://github.com/Double-FW/Au
 
 ## S010 — docs/07-evaluation-and-qa.md
 
-**Source:** [docs/07-evaluation-and-qa.md](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/07-evaluation-and-qa.md)
+**Source:** [docs/07-evaluation-and-qa.md](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/07-evaluation-and-qa.md)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
 **Original Git blob:** `609a56901f87a12efa968e675d566c68c905ea5b`
 
 # 7. Evaluate understanding, effort and enjoyment
 
-[Repository home](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/README.md) · [Source register](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md)
+[Repository home](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/README.md) · [Source register](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md)
 
 ## Three complementary reviews
 
@@ -816,7 +824,7 @@ Avoid selecting only expert AD users or people who already know the programme. P
 
 Prepare outcome questions in advance, without feeding participants the intended answers. Ask them to describe the sequence, meaning or process in their own words. For practical material, use a safe and appropriate comprehension task rather than exposing participants to hazards. For drama, ask about relationships, action and uncertainty without requiring the editor's preferred interpretation of ambiguous scenes.
 
-Assess enjoyment separately from comprehension. A listener may understand a scene while finding AD intrusive, lifeless or exhausting. Conversely, entertaining narration can conceal an omitted fact. Use the [audience template](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/templates/audience-evaluation.md) and review disagreements rather than averaging them away.
+Assess enjoyment separately from comprehension. A listener may understand a scene while finding AD intrusive, lifeless or exhausting. Conversely, entertaining narration can conceal an omitted fact. Use the [audience template](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/templates/audience-evaluation.md) and review disagreements rather than averaging them away.
 
 ## Release decisions
 
@@ -826,7 +834,7 @@ Other issues require an explicit decision based on impact, frequency, genre and 
 
 Record finding, timecode, impact, evidence, proposed fix, owner, due date and retest result. Keep personal audience data separate from public issue tracking. If an issue is discovered after publication, issue the correction, replace affected assets on every intended platform and check that the fixed version is live.
 
-Foundations: audience involvement in [S02, S06 and S10](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md). The procedures, severity decisions and release gates here are Double FW recommendations, not externally validated scoring standards.
+Foundations: audience involvement in [S02, S06 and S10](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md). The procedures, severity decisions and release gates here are Double FW recommendations, not externally validated scoring standards.
 
 
 ---
@@ -835,15 +843,15 @@ Foundations: audience involvement in [S02, S06 and S10](https://github.com/Doubl
 
 ## S011 — docs/08-sources-and-editorial-decisions.md
 
-**Source:** [docs/08-sources-and-editorial-decisions.md](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md)
+**Source:** [docs/08-sources-and-editorial-decisions.md](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
 **Original Git blob:** `098cf3996589b0a193b014cb3b9a31d4116338c1`
 
 # 8. Sources, provenance and editorial decisions
 
-[Repository home](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/README.md)
+[Repository home](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/README.md)
 
 Reviewed on 1 November 2026. This register distinguishes published guidance, historical material, audience evidence, an illustrative broadcaster case and this repository's original recommendations. External links are references, not a requirement to retrieve every source before using the guidance.
 
@@ -955,15 +963,15 @@ No third-party PDF, programme script, recording or image is included. Examples a
 
 ## S012 — examples/editorial-examples.md
 
-**Source:** [examples/editorial-examples.md](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/examples/editorial-examples.md)
+**Source:** [examples/editorial-examples.md](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/examples/editorial-examples.md)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
 **Original Git blob:** `fde7c48295d4a10edeb1cb83815b6816ec478d7b`
 
 # Worked editorial examples
 
-[Repository home](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/README.md)
+[Repository home](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/README.md)
 
 All examples below are invented for this repository. They are not extracts from programmes or source guides. Cue wording is illustrative: final timing needs a recorded read against the actual cut.
 
@@ -1064,9 +1072,9 @@ All examples below are invented for this repository. They are not extracts from 
 
 ## S013 — templates/ad-cue-sheet.csv
 
-**Source:** [templates/ad-cue-sheet.csv](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/templates/ad-cue-sheet.csv)
+**Source:** [templates/ad-cue-sheet.csv](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/templates/ad-cue-sheet.csv)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
 **Original Git blob:** `f09a3be8fdad6e4c6b9e5f057f2b58cc466e62de`
 
@@ -1081,9 +1089,9 @@ Cue_ID,Programme_ID,Cut_version,Language,Frame_rate,Timecode_origin,In_timecode,
 
 ## S014 — templates/audience-evaluation.md
 
-**Source:** [templates/audience-evaluation.md](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/templates/audience-evaluation.md)
+**Source:** [templates/audience-evaluation.md](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/templates/audience-evaluation.md)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
 **Original Git blob:** `8076f37e302334d01fc85446eeea2df39adbd02c`
 
@@ -1141,9 +1149,9 @@ For a comparison, use equivalent excerpts and vary presentation order where feas
 
 ## S015 — templates/commissioning-brief.md
 
-**Source:** [templates/commissioning-brief.md](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/templates/commissioning-brief.md)
+**Source:** [templates/commissioning-brief.md](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/templates/commissioning-brief.md)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
 **Original Git blob:** `37554487c6b4e39c6a7b36412b3b73985fc7e17e`
 
@@ -1202,9 +1210,9 @@ Copy and complete this form for each programme or agreed recurring format. A fie
 
 ## S016 — templates/release-and-decision-record.md
 
-**Source:** [templates/release-and-decision-record.md](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/templates/release-and-decision-record.md)
+**Source:** [templates/release-and-decision-record.md](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/templates/release-and-decision-record.md)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
 **Original Git blob:** `e9403e4f3ce761cbfc28e55bb675700e1f9b4756`
 
@@ -1262,9 +1270,9 @@ Do not put audience participants' personal data, unpublished footage or confiden
 
 ## S017 — templates/visual-information-audit.csv
 
-**Source:** [templates/visual-information-audit.csv](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/templates/visual-information-audit.csv)
+**Source:** [templates/visual-information-audit.csv](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/templates/visual-information-audit.csv)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
 **Original Git blob:** `8666df37dbd0b292ff6425886ad32d4465cb72b4`
 
@@ -1279,9 +1287,9 @@ Item_ID,Programme_ID,Cut_version,Language,Platform_version,In_timecode,Out_timec
 
 ## S018 — LICENSE
 
-**Source:** [LICENSE](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/LICENSE)
+**Source:** [LICENSE](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/LICENSE)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
 **Original Git blob:** `3149d6917c830929b7a4b29366a0ab796207731c`
 
@@ -1316,9 +1324,9 @@ SOFTWARE.
 
 ## S019 — Production_Workflow_and_Handoff_Map.md
 
-**Source:** [Production_Workflow_and_Handoff_Map.md](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/Production_Workflow_and_Handoff_Map.md)
+**Source:** [Production_Workflow_and_Handoff_Map.md](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/Production_Workflow_and_Handoff_Map.md)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
 **Original Git blob:** `58c68c941ea8bddc04ecd918d7dc97041845be5d`
 
@@ -1400,15 +1408,15 @@ Report what was checked against which exact version, with scope and evidence. Pr
 
 ## S020 — CONTRIBUTING.md
 
-**Source:** [CONTRIBUTING.md](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/CONTRIBUTING.md)
+**Source:** [CONTRIBUTING.md](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/CONTRIBUTING.md)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
 **Original Git blob:** `2efef0be85e28f3d2add045b6876830eed6ee6a2`
 
 # Contributing to Audio Descriptions
 
-Use this repository to improve editorial guidance, practical methods and accessible production resources. Begin with the [README](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/README.md), [agent guidance](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/AGENTS.md) and [sources and editorial decisions](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/docs/08-sources-and-editorial-decisions.md).
+Use this repository to improve editorial guidance, practical methods and accessible production resources. Begin with the [README](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/README.md), [agent guidance](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/AGENTS.md) and [sources and editorial decisions](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/docs/08-sources-and-editorial-decisions.md).
 
 ## Propose a focused change
 
@@ -1416,7 +1424,7 @@ Use this repository to improve editorial guidance, practical methods and accessi
 2. Explain the proposed correction, its evidence and any uncertainty. Separate current primary-source requirements from historical guidance, repository recommendations and invented examples.
 3. Preserve meaningful sound, timing, intended disclosure and respectful representation. Do not infer identity, diagnosis, motives or audience preferences from appearance.
 4. Keep programme, participant and other confidential information out of public commits. Use invented examples or material explicitly authorised for public reuse.
-5. Update affected navigation and the [changelog](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/CHANGELOG.md). Keep any changed source's qualifications close to its claims.
+5. Update affected navigation and the [changelog](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/CHANGELOG.md). Keep any changed source's qualifications close to its claims.
 
 ## Check the result
 
@@ -1426,7 +1434,7 @@ The [sync setup](https://github.com/Double-FW/Audio-Descriptions/blob/main/huggi
 
 ## Rights and attribution
 
-Keep the [MIT copyright and permission notice](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/LICENSE) and [rights boundaries](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/RIGHTS.md). Preserve relevant attribution and third-party notices. Do not add third-party scripts, PDFs, recordings, stills or other material without an established right to redistribute it. A public link does not grant that right.
+Keep the [MIT copyright and permission notice](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/LICENSE) and [rights boundaries](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/RIGHTS.md). Preserve relevant attribution and third-party notices. Do not add third-party scripts, PDFs, recordings, stills or other material without an established right to redistribute it. A public link does not grant that right.
 
 
 ---
@@ -1435,9 +1443,9 @@ Keep the [MIT copyright and permission notice](https://github.com/Double-FW/Audi
 
 ## S021 — CHANGELOG.md
 
-**Source:** [CHANGELOG.md](https://github.com/Double-FW/Audio-Descriptions/blob/9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1/CHANGELOG.md)
+**Source:** [CHANGELOG.md](https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/CHANGELOG.md)
 
-**Revision:** `9cdc7f5ee1b1c26f09e9b259400c56a0d57696b1`
+**Revision:** `e81806ba69b74e1eaa9b58939d8a1d1b52582d07`
 
 **Original Git blob:** `58dd23cb1e3ddb87970937bc0bb489a6d1411233`
 
